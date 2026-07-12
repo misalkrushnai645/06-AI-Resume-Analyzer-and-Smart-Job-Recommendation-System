@@ -17,7 +17,7 @@ st.set_page_config(
 model = joblib.load("job_role_model.pkl")
 tfidf = joblib.load("tfidf_vectorizer.pkl")
 label_encoder = joblib.load("label_encoder.pkl")
-job_roles = pd.read_csv("datasets/job_roles.csv")
+job_roles = pd.read_csv("job_roles.csv")
 
 # -------------------------------
 # Application Title
